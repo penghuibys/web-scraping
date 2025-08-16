@@ -1,0 +1,21 @@
+{
+  "name": "playwright-domain-crawler",
+  "version": "1.0.0",
+  "description": "A production-level Playwright crawler for analyzing large-scale domains with concurrency, retries, and logging.",
+  "main": "playwright-domain-crawler.ts",
+  "scripts": {
+    "start": "ts-node playwright-domain-crawler.ts",
+    "build": "tsc"
+  },
+  "author": "Henry",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "keywords": []
+}
