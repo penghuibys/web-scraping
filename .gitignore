@@ -1,0 +1,12 @@
+# Node.js dependencies
+# Ignore node_modules directory
+node_modules/
+
+.DS_Store
+
+npm-debug.log
+
+# Logs
+crawler.log
+
+results.json
