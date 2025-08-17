@@ -7,9 +7,9 @@ const CONCURRENCY_LIMIT = 10;
 const MAX_RETRIES = 2;
 const SLEEP_MIN = 100;
 const SLEEP_MAX = 500;
-const RESULT_FILE = 'results.json';
+const randomSuffix = Math.random().toString(36).substring(2, 10);
+const RESULT_FILE = `results_${randomSuffix}.json`;
 const LOG_FILE = 'crawler.log';
-const DOMAIN_FILE = 'domains.json'; // 输入 JSON 文件
 
 interface DomainResult {
   domain: string;

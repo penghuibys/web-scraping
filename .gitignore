@@ -9,4 +9,4 @@ npm-debug.log
 # Logs
 crawler.log
 
-results.json
+results*.json
